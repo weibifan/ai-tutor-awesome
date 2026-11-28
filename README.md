@@ -82,6 +82,7 @@ Upload documents and ask questions. Generates summaries, study guides, and **pod
 
 | Project | Description | Stars | Stack |
 |---------|-------------|-------|-------|
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | Animated whiteboard lesson replay and model benchmarks; generation needs API keys | ⭐ 580 | Python / JavaScript |
 | [DeepTutor](https://github.com/HKUDS/DeepTutor) | Agent-native tutoring with memory | ⭐ 17k+ | Python |
 | [Khanmigo](https://www.khanacademy.org/khan-labs) *(closed)* | Khan Academy AI tutor (GPT-4) | — | — |
 
