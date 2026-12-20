@@ -98,6 +98,7 @@ Upload documents and ask questions. Generates summaries, study guides, and **pod
 |---------|-------------|-------|-------|
 | [NotebookLM](https://notebooklm.google.com) *(closed)* | Google AI notebook | — | — |
 | [Obsidian Smart Connections](https://github.com/brianpetro/obsidian-smart-connections) | AI knowledge discovery in Obsidian | ⭐ 2k+ | TypeScript |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ---
 
