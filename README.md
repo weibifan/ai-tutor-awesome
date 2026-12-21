@@ -84,6 +84,7 @@ Upload documents and ask questions. Generates summaries, study guides, and **pod
 |---------|-------------|-------|-------|
 | [DeepTutor](https://github.com/HKUDS/DeepTutor) | Agent-native tutoring with memory | ⭐ 17k+ | Python |
 | [Khanmigo](https://www.khanacademy.org/khan-labs) *(closed)* | Khan Academy AI tutor (GPT-4) | — | — |
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | Permission-gated tutor skill, source-grounded study paths and quizzes; own-material generation requires API keys | ![Stars](https://img.shields.io/github/stars/lynote-ai/ai-study-agent) | Python / Agent Skills |
 
 ## 📹 Course & Video Learning
 
